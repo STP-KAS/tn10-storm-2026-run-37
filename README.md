@@ -12,10 +12,10 @@
 |---|---|
 | Target | A table of the desk template and the desk fee estimate with our lane off, then at ready cap 16, then off again. The lane returns to zero |
 | The change | One knob: the ready cap, set at 16. Thirty chains are available. The rate stays 460 sompi per gram. No payment ladder. No second lane. No fee climb |
-| Met or not met | not scored. This page was written before any submit |
-| Retry count | 0. A miss is a new repo. This one is not resumed |
+| Met or not met | **met** on the table and on the lane returning to zero. BASE 16:24–16:26Z: fee estimate 100 / 100 / 100, lane submit 0; one sample at 16:24:14Z read 50 other transactions and template mass 430 while the size field was 0. HOLD 16:27–16:31Z: the lane log shows 16 pending and 420–449 submit-OK a minute, node rate 460. The probe's 17 HOLD samples, through 16:32, have template storage mass from 0 to 335,107, all under 400,000, medians about 266,700–266,800 (one heavy transaction). Ready-mass medians are 4.43–8.55 blocks. The fee cap stopped new submits at 16:32:41Z (288 submit-OK in that minute, fees 3,007.72 tKAS). RETURN 16:33–16:35Z is a fee estimate of 100 / 100 / 100, and the lane's pending is 0 from 16:33. 2,451 submit-OK, 0 rejects |
+| Retry count | 0. The next attempt is a new repo. This one is not resumed |
 | Core tags | — |
-| Status | planned. Not armed |
+| Status | done. Closed from the lane log and the probe |
 
 Plan, lock, and the prediction are in [plan/PLAN.md](plan/PLAN.md), [locks/LOCKED.md](locks/LOCKED.md), and [plan/PREDICTIONS.md](plan/PREDICTIONS.md). Written before any submit.
 
